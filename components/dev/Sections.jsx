@@ -16,7 +16,7 @@ const Card = ({ href, title, body, tag }) => (
     </div>
     <p className="text-white/45 text-sm leading-relaxed flex-1">{body}</p>
     {tag && (
-      <span className="inline-block mt-4 font-mono text-[10px] uppercase tracking-[0.16em] text-[#38bdf8]/70">{tag}</span>
+      <span className="inline-block mt-4 font-mono text-[10px] uppercase tracking-[0.16em] text-[#f5a524]/70">{tag}</span>
     )}
   </a>
 );
@@ -48,7 +48,7 @@ export function QuickStart() {
               <p className="text-white/45 text-sm leading-relaxed mb-3">
                 Rust installs the pinned version from <Code>rust-toolchain.toml</Code> on first build,
                 with clippy, rustfmt and the wasm target. Install{" "}
-                <a className="text-[#38bdf8]/80 hover:text-[#38bdf8]" href="https://github.com/casey/just" target="_blank" rel="noopener noreferrer">just</a>{" "}
+                <a className="text-[#f5a524]/80 hover:text-[#f5a524]" href="https://github.com/casey/just" target="_blank" rel="noopener noreferrer">just</a>{" "}
                 for the shortcuts below. On Ubuntu you also need:
               </p>
               <Terminal
@@ -99,7 +99,7 @@ function Step({ n, title, children }) {
   return (
     <div>
       <div className="flex items-center gap-3 mb-3">
-        <span className="font-mono text-[11px] text-[#38bdf8]/70">0{n}</span>
+        <span className="font-mono text-[11px] text-[#f5a524]/70">0{n}</span>
         <h3 className="text-white font-semibold tracking-tight">{title}</h3>
       </div>
       {children}
@@ -186,7 +186,7 @@ export function Architecture() {
         <div className="grid lg:grid-cols-[0.8fr_1.2fr] gap-14 items-start">
           <Reveal className="lg:sticky lg:top-28">
             <p className="flex items-center gap-3 font-mono text-[11px] uppercase tracking-[0.18em] text-white/40 mb-4">
-              <span className="w-8 h-px bg-[#38bdf8]/70" />
+              <span className="w-8 h-px bg-[#f5a524]/70" />
               03 / The shape of it
             </p>
             <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-white mb-5 leading-tight">
@@ -208,7 +208,7 @@ export function Architecture() {
               href={`${AGENTS}/ROADMAP.md`}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-[0.14em] text-[#38bdf8]/80 hover:text-[#38bdf8]"
+              className="inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-[0.14em] text-[#f5a524]/80 hover:text-[#f5a524]"
             >
               Read the philosophy <ArrowUpRight className="w-3.5 h-3.5" />
             </a>
@@ -219,7 +219,7 @@ export function Architecture() {
             <div className="grid gap-px bg-white/[0.08] border border-white/[0.08]">
               {LAYERS.map(([path, name, desc]) => (
                 <div key={path} className="bg-[#0b0c0e] px-4 py-3.5 grid sm:grid-cols-[210px_1fr] gap-x-5 gap-y-1">
-                  <code className="font-mono text-[12px] text-[#38bdf8]/80">{path}</code>
+                  <code className="font-mono text-[12px] text-[#f5a524]/80">{path}</code>
                   <div>
                     <div className="text-sm text-white/80 font-medium">{name}</div>
                     <div className="text-[12px] text-white/35 mt-0.5">{desc}</div>
@@ -259,7 +259,7 @@ export function PluginAnatomy() {
                 <div key={k} className="bg-[#0b0c0e] px-4 py-3.5 grid grid-cols-[84px_1fr] gap-x-4">
                   <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-white/40 pt-0.5">{k}</span>
                   <div>
-                    <code className="font-mono text-[12px] text-[#38bdf8]/80">{crate}</code>
+                    <code className="font-mono text-[12px] text-[#f5a524]/80">{crate}</code>
                     <div className="text-[12px] text-white/35 mt-0.5">{d}</div>
                   </div>
                 </div>
@@ -284,7 +284,7 @@ export function PluginAnatomy() {
               Projects switch plugins in <Code>Pulsar.toml</Code>. First-party plugins live in
               their own <Code>Plugin_&lt;Kind&gt;</Code> repositories and are pinned into the main
               workspace as submodules. Start with the{" "}
-              <a className="text-[#38bdf8]/80 hover:text-[#38bdf8]" href={`${AGENTS}/PLUGIN_SYSTEM.md`} target="_blank" rel="noopener noreferrer">plugin system guide</a>.
+              <a className="text-[#f5a524]/80 hover:text-[#f5a524]" href={`${AGENTS}/PLUGIN_SYSTEM.md`} target="_blank" rel="noopener noreferrer">plugin system guide</a>.
             </p>
           </Reveal>
         </div>
@@ -327,7 +327,7 @@ export function Workflow() {
             <div className="grid gap-px bg-white/[0.08] border border-white/[0.08]">
               {COMMANDS.map(([c, d]) => (
                 <div key={c} className="bg-[#0b0c0e] px-4 py-3 grid sm:grid-cols-[210px_1fr] gap-x-4 gap-y-0.5">
-                  <code className="font-mono text-[12px] text-[#38bdf8]/80">{c}</code>
+                  <code className="font-mono text-[12px] text-[#f5a524]/80">{c}</code>
                   <span className="text-[12px] text-white/40">{d}</span>
                 </div>
               ))}
@@ -338,7 +338,7 @@ export function Workflow() {
             <ol className="grid gap-px bg-white/[0.08] border border-white/[0.08]">
               {RULES.map(([t, d], i) => (
                 <li key={t} className="bg-[#0b0c0e] px-4 py-3.5 flex gap-4">
-                  <span className="font-mono text-[11px] text-[#38bdf8]/60 pt-0.5">0{i + 1}</span>
+                  <span className="font-mono text-[11px] text-[#f5a524]/60 pt-0.5">0{i + 1}</span>
                   <div>
                     <div className="text-sm text-white/80 font-medium">{t}</div>
                     <div className="text-[12px] text-white/35 mt-0.5 leading-relaxed">{d}</div>
@@ -387,7 +387,7 @@ export function ReadTheCode() {
               className="group bg-[#0b0c0e] hover:bg-[#0f1013] px-4 py-4 transition-colors"
             >
               <div className="flex items-center justify-between">
-                <code className="font-mono text-[12px] text-[#38bdf8]/80">{name}.md</code>
+                <code className="font-mono text-[12px] text-[#f5a524]/80">{name}.md</code>
                 <ArrowUpRight className="w-3.5 h-3.5 text-white/20 group-hover:text-white/60 transition-colors" />
               </div>
               <div className="text-[12px] text-white/40 mt-1.5 leading-relaxed">{d}</div>
@@ -434,7 +434,7 @@ export function Community() {
                     className="group bg-[#0b0c0e] hover:bg-[#0f1013] px-4 py-3.5 transition-colors flex items-center justify-between gap-4"
                   >
                     <div>
-                      <code className="font-mono text-[12px] text-[#38bdf8]/80">{n}</code>
+                      <code className="font-mono text-[12px] text-[#f5a524]/80">{n}</code>
                       <div className="text-[12px] text-white/35 mt-0.5">{d}</div>
                     </div>
                     <ArrowUpRight className="w-3.5 h-3.5 shrink-0 text-white/20 group-hover:text-white/60 transition-colors" />

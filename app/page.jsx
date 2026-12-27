@@ -3,7 +3,7 @@ import { QuickStart, Paths, Architecture, PluginAnatomy, Workflow, ReadTheCode, 
 
 export default function DevHome() {
   return (
-    <main className="bg-black">
+    <main>
       <DevHero />
       <QuickStart />
       <Paths />

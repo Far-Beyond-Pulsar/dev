@@ -8,14 +8,14 @@ import { Terminal, NATIVE } from "./ui";
 const FACTS = [
   ["Rust", "the whole engine, editor included"],
   ["25+", "first-party plugins, each its own repo"],
-  ["MIT", "licensed, developed in the open"],
+  ["MPL 2.0", "licensed, developed in the open"],
   ["Linux · Windows · macOS", "Linux gates every PR; all three run on main"],
 ];
 
 export default function DevHero() {
   return (
     <section className="relative pt-36 pb-20 px-5 overflow-hidden">
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_60%_50%_at_70%_0%,rgba(14,165,233,0.07),transparent)]" />
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_60%_50%_at_70%_0%,rgba(245,165,36,0.07),transparent)]" />
       <div className="relative z-10 max-w-6xl mx-auto">
         <div className="grid lg:grid-cols-[1.1fr_0.9fr] gap-14 items-center">
           <motion.div
@@ -24,7 +24,7 @@ export default function DevHero() {
             transition={{ duration: 0.6 }}
           >
             <p className="flex items-center gap-3 font-mono text-[11px] uppercase tracking-[0.18em] text-white/40 mb-8">
-              <span className="w-8 h-px bg-[#38bdf8]/70" />
+              <span className="w-8 h-px bg-[#f5a524]/70" />
               Developers
               <span className="h-3 w-px bg-white/15 ml-1" />
               <span className="text-amber-300/70 flex items-center gap-2">
@@ -35,7 +35,7 @@ export default function DevHero() {
             <h1 className="text-5xl sm:text-7xl font-bold tracking-[-0.03em] text-white leading-[1.02] mb-6">
               Build the
               <br />
-              <OutlineText text="engine." color="rgba(56, 189, 248, 0.85)" />
+              <OutlineText text="engine." color="rgba(245, 165, 36, 0.85)" />
             </h1>
             <p className="text-white/45 text-lg leading-relaxed max-w-xl mb-9">
               Everything you need to get Pulsar building, find your way around a workspace of
@@ -45,7 +45,7 @@ export default function DevHero() {
             <div className="flex flex-wrap gap-3">
               <a
                 href="#start"
-                className="inline-flex items-center gap-2 px-6 py-3 bg-[#0ea5e9] hover:bg-[#0284c7] text-white font-mono text-[12px] uppercase tracking-[0.12em] rounded-md transition-colors"
+                className="inline-flex items-center gap-2 px-6 py-3 bg-[#f5a524] hover:bg-[#ffc457] text-black font-mono text-[12px] uppercase tracking-[0.12em] rounded-md transition-colors"
               >
                 Set up your environment
                 <ArrowRight className="w-4 h-4" />

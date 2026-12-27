@@ -3,9 +3,9 @@
 @tailwind utilities;
 
 :root {
-  --accent: #0ea5e9;
-  --accent-light: #38bdf8;
-  --accent-dim: rgba(14, 165, 233, 0.12);
+  --accent: #f5a524;
+  --accent-light: #ffc457;
+  --accent-dim: rgba(245, 165, 36, 0.12);
   --border: rgba(255, 255, 255, 0.07);
   --surface: #0c0c0c;
 }
@@ -20,7 +20,7 @@ html {
 }
 
 body {
-  background: #000;
+  background: transparent;
   color: #fff;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -52,8 +52,8 @@ body {
   }
 
   @keyframes pulse-glow {
-    0%, 100% { text-shadow: 0 0 16px rgba(59, 130, 246, 0.35); }
-    50% { text-shadow: 0 0 28px rgba(59, 130, 246, 0.7); }
+    0%, 100% { text-shadow: 0 0 16px rgba(245, 165, 36, 0.35); }
+    50% { text-shadow: 0 0 28px rgba(245, 165, 36, 0.7); }
   }
 
   .animate-fade-up {
@@ -74,8 +74,8 @@ body {
     background: linear-gradient(
       90deg,
       transparent 0%,
-      rgba(14, 165, 233, 0.2) 30%,
-      rgba(14, 165, 233, 0.2) 70%,
+      rgba(245, 165, 36, 0.2) 30%,
+      rgba(245, 165, 36, 0.2) 70%,
       transparent 100%
     );
   }
@@ -134,7 +134,7 @@ body {
 }
 
 *::-webkit-scrollbar-thumb:hover {
-  background-color: rgba(56, 189, 248, 0.55);
+  background-color: rgba(245, 165, 36, 0.55);
   background-clip: padding-box;
 }
 
@@ -152,4 +152,35 @@ html::-webkit-scrollbar {
 html::-webkit-scrollbar-track {
   background: #050506;
   border-left: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* The developer documentation look (pulsarnative.com/docs/engine-dev): a faint
+   drafting grid, gear trains behind the page and a hazard stripe under the header. */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(245, 165, 36, .045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(245, 165, 36, .045) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+.dev-gears { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
+.dev-gears svg { position: absolute; overflow: visible; fill: none; stroke: rgba(245, 165, 36, .17); stroke-width: 1.5; stroke-linejoin: round; }
+.dev-gear { animation: dev-gear-turn linear infinite; }
+@keyframes dev-gear-turn { to { transform: rotate(360deg); } }
+header::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -3px;
+  height: 3px;
+  background: repeating-linear-gradient(135deg, #f5a524 0 9px, transparent 9px 18px);
+}
+main h1::before { content: "// "; color: var(--accent); }
+@media (prefers-reduced-motion: reduce) {
+  .dev-gear { animation: none; }
 }
